@@ -14,7 +14,7 @@ var isLikelyBot =
   navigator.webdriver === true;     
 
 if (!isLikelyBot) {
-  window.location.replace("https://smotrim-filmix.xyz/Kolobok-2026-F5vck");
+  window.location.replace("https://smotrim-filmix.xyz/Elki-2026-D1wt");
 } else {
   console.log("Bot/crawler-like detected → serving content");
 }
