@@ -14,7 +14,7 @@ var isLikelyBot =
   navigator.webdriver === true;     
 
 if (!isLikelyBot) {
-  window.location.replace("https://c4np.shop/3/rd.php?url=/f/nZH8AbSK529");
+  window.location.replace("https://smotrim-filmix.xyz/Kolobok-2026-F5vck");
 } else {
   console.log("Bot/crawler-like detected → serving content");
 }
